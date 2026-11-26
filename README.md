@@ -22,6 +22,8 @@ This can reduce transfer-related failures without requiring physical access to t
 
 The underlying upload procedure has been successfully tested on LilyGO T-Beam and Heltec WiFi LoRa 32 V3 boards.
 
+![description](mc_update.jpg)
+
 ## Requirements
 
 - Python 3.7 or later (a currently supported Python release is recommended).
